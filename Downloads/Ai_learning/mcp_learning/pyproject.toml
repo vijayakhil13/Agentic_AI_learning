@@ -1,0 +1,23 @@
+[project]
+name = "mcp_learning"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "venkat vineeth", email = "venkatvineeth51@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "langchain>=1.5.2",
+    "langchain-groq>=1.2.1",
+    "langchain-mcp-adapters>=0.3.2",
+    "langgraph>=1.2.24",
+    "mcp>=1.30.0",
+]
+
+[project.scripts]
+mcp_learning = "mcp_learning:main"
+
+[build-system]
+requires = ["uv_build>=0.12.13,<0.13.0"]
+build-backend = "uv_build"
