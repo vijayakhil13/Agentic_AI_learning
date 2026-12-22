@@ -7,3 +7,4 @@ langchain-google-genai
 langchain_tavily
 langchain-mcp-adapters
 mcp
+chromadb
