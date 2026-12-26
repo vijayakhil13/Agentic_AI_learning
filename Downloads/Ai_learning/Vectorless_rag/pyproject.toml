@@ -1,0 +1,20 @@
+[project]
+name = "vectorless-rag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "venkat vineeth", email = "venkatvineeth51@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "groq>=1.7.0",
+    "pageindex>=0.8.13",
+]
+
+[project.scripts]
+vectorless-rag = "vectorless_rag:main"
+
+[build-system]
+requires = ["uv_build>=0.12.13,<0.13.0"]
+build-backend = "uv_build"
